@@ -1,0 +1,14 @@
+function OnEvent(event, arg)
+    if event == "MOUSE_BUTTON_PRESSED" and arg == 4 then
+        PressMouseButton(1)
+        Sleep(450)
+ 
+        PressKey("v")
+        Sleep(150)
+        ReleaseKey("v")
+        Sleep(1)
+ 
+        ReleaseMouseButton(1)
+        Sleep(1)
+    end
+end
